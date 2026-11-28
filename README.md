@@ -106,7 +106,7 @@ Ramas del repositorio:
 ## Cómo clonar y comprobar que compila
 1. Abrir IntelliJ IDEA.
 2. En la pantalla de inicio, seleccionar **Clone Repository**.
-3. Pegar la URL del repositorio ([https://github.com/catthyy25/kata5]) y cambiar la carpeta de destino.
+3. Pegar la URL del repositorio https://github.com/catthyy25/kata5 y cambiar la carpeta de destino.
 4. Esperar a que Maven cargue los módulos, hacer **package** en `fibonacci-service` y `prime-service`, abrir Docker Desktop y seguir los pasos de "Cómo compilar y ejecutar".
 
 ## Evidencias de verificación y pruebas
