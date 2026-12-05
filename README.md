@@ -13,7 +13,7 @@ El proyecto se gestiona con Maven y el despliegue de NGINX y Consul con Docker C
 cd load-balancer
 docker compose up --build -d
 ```
-3. Arrancar las réplicas (una terminal por réplica), desde la carpeta `load-balancer`:
+3. Arrancar las réplicas (una terminal por réplica):
 ```
 java -jar ../fibonacci-service/target/fibonacci-service-1.0.jar f1 localhost 8081 http://localhost:8500
 java -jar ../fibonacci-service/target/fibonacci-service-1.0.jar f2 localhost 8082 http://localhost:8500
@@ -84,8 +84,9 @@ Al arrancar, se registra en Consul con un JSON (id, nombre, dirección, puerto y
 | `/api/v1/primes/` | `prime_1` | `prime_service_v1` | p1 (8084), p2 (8085) |
 | cualquier otra | — | — | `404` |
 
-## Instrucciones para comprobar el reparto, la baja y el alta
-Interfaz de Consul: http://localhost:8500
+## Instrucciones para comprobar
+Con el Docker Desktop abierto y con `consul` y `nginx` en verde. 
+Abrimos la interfaz de Consul: http://localhost:8500
 
 **Enlaces al navegador**
 ```
