@@ -1,3 +1,5 @@
+# Kata 5
+
 ## Objetivo de la entrega
 El objetivo de esta entrega es practicar el **balanceo de carga dinámico** con NGINX y Consul. NGINX actúa como punto de entrada y dirige cada ruta pública a un grupo de réplicas (`upstream`). Consul registra las réplicas, 
 comprueba su salud y permite descubrirlas, de modo que se pueden dar de baja o de alta a las réplicas.
